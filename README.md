@@ -1,4 +1,4 @@
-# Revolutionizing Industrial Machinery Maintenance with ML
+# Revolutionizing Industrial Machinery Maintenance Using ML Models
 
 A machine learning project for **predictive maintenance** in industrial machinery. By analyzing sensor data, this system predicts equipment operational states across multiple failure types, reducing downtime, optimizing maintenance schedules, and improving efficiency.
 
